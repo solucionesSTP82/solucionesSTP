@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soluciones STP · Teneduría Profesional y Asesoría Empresarial</title>
+<meta name="description" content="Soluciones STP: teneduría de libros, gestión tributaria, gestión comercial y contable, y gestión documental en Nueva Gerona, Isla de la Juventud. Trabajemos juntos y seré su compañero de crecimiento.">
+<meta property="og:title" content="Soluciones STP · Teneduría Profesional">
+<meta property="og:description" content="Trabajemos juntos y seré su compañero de crecimiento. Gestión tributaria, comercial, contable y documental para su negocio.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e3b2e">
+<link rel="shortcut icon" href="img/Logo180x180.png" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Soluciones STP",
+  "description": "Servicio de teneduría profesional, gestión tributaria, comercial, contable y documental.",
+  "telephone": "+5358755513",
+  "email": "yoepro2022@gmail.com",
+  "url": "https://solucionesstp82.github.io/solucionesSTP/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle 49 entre 22 y 24",
+    "addressLocality": "Nueva Gerona",
+    "addressRegion": "Isla de la Juventud",
+    "addressCountry": "CU"
+  },
+  "openingHours": ["Mo-Fr 10:00-16:00", "Sa 10:00-13:00"]
+}
+</script>
+<style>
+:root{
+  --bg:#faf9f6;
+  --ink:#13231d;
+  --green:#0e3b2e;
+  --green-deep:#0b2f25;
+  --green-soft:#123f31;
+  --gold:#c9a227;
+  --gold-2:#e3c05c;
+  --muted:#5b6b64;
+  --line:#e6e1d4;
+  --card:#ffffff;
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+html,body{overflow-x:clip}
+body{
+  font-family:'Manrope',system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.65;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+::selection{background:var(--gold);color:#221a04}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+
+.container{width:min(1140px,92%);margin-inline:auto}
+.section{padding:clamp(72px,10vw,120px) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:16px;
+}
+.eyebrow::before{content:'';width:28px;height:2px;background:var(--gold);border-radius:2px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem);letter-spacing:-.01em}
+h3{font-size:clamp(1.15rem,2vw,1.35rem)}
+.lead{color:var(--muted);font-size:clamp(1rem,1.4vw,1.1rem);max-width:60ch}
+
+/* ---------- Botones ---------- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;letter-spacing:.02em;cursor:pointer;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+  white-space:nowrap;
+}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#241b04;box-shadow:0 8px 22px rgba(201,162,39,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(201,162,39,.38)}
+.btn-ghost{border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-soft);transform:translateY(-2px);box-shadow:0 12px 26px rgba(14,59,46,.25)}
+.btn-wa{background:#25D366;color:#fff}
+.btn-wa:hover{background:#1fbe5c;transform:translateY(-2px);box-shadow:0 12px 26px rgba(37,211,102,.35)}
+
+/* ---------- Navegación ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:14px 0;color:#fff;
+  transition:background .3s,box-shadow .3s,color .3s;
+}
+.nav .container{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:600;font-size:1.12rem;letter-spacing:.01em}
+.brand img{width:34px;height:34px;border-radius:9px;object-fit:cover;background:rgba(255,255,255,.12)}
+.nav-links{display:flex;align-items:center;gap:clamp(18px,2.6vw,34px)}
+.nav-links a{font-weight:600;font-size:.92rem;color:rgba(255,255,255,.88);position:relative;padding:4px 0}
+.nav-links a:not(.btn)::after{
+  content:'';position:absolute;left:0;bottom:-4px;height:2px;width:0;
+  background:var(--gold);border-radius:2px;transition:width .25s;
+}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.btn-nav{padding:10px 20px;font-size:.85rem}
+.brand,.menu-btn{position:relative;z-index:2}
+.nav::before{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none}
+.nav.scrolled::before{background:rgba(250,249,246,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.nav.scrolled{box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.nav.scrolled .brand{color:var(--ink)}
+.nav.scrolled .nav-links a:not(.btn){color:var(--ink)}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.menu-btn span{display:block;width:22px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s,opacity .3s}
+.nav.open .menu-btn span:first-child{transform:translateY(4px) rotate(45deg)}
+.nav.open .menu-btn span:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;
+  padding:130px 0 90px;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(620px 420px at 85% 8%,rgba(201,162,39,.16),transparent 65%),
+    radial-gradient(520px 380px at 8% 92%,rgba(227,192,92,.10),transparent 60%),
+    linear-gradient(160deg,#0b2f25 0%,#0e3b2e 55%,#123f31 100%);
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background-image:radial-gradient(circle,rgba(255,255,255,.055) 1px,transparent 1.6px);
+  background-size:26px 26px;pointer-events:none;
+}
+.hero .container{position:relative;z-index:2}
+.hero h1{font-size:clamp(2.3rem,6.4vw,4.1rem);max-width:16ch;letter-spacing:-.015em}
+.hero .slogan{
+  font-family:'Fraunces',serif;font-style:italic;font-weight:400;
+  font-size:clamp(1.15rem,2.4vw,1.5rem);color:var(--gold-2);
+  margin:20px 0 14px;max-width:44ch;
+}
+.hero .desc{color:rgba(255,255,255,.78);max-width:58ch;margin-bottom:34px}
+.hero-inner{display:flex;align-items:center;gap:clamp(36px,6vw,80px)}
+.hero-content{flex:1 1 auto;min-width:0}
+.qr-card{
+  flex:0 0 auto;border-radius:18px;padding:14px 14px 12px;
+  box-shadow:0 24px 60px rgba(0,0,0,.4);text-align:center;max-width:236px;
+}
+.qr-card a{display:block;border-radius:10px;overflow:hidden;transition:transform .25s}
+.qr-card a:hover{transform:scale(1.04)}
+.qr-card img{width:clamp(160px,17vw,250px);height:auto;display:block;border-radius:12px}
+.qr-cap{font-size:.78rem;font-weight:700;color:var(--muted);margin-top:10px;line-height:1.4}
+.qr-cap span{color:#1fbe5c}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.hero-pdf{
+  display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,.75);
+  font-weight:600;font-size:.9rem;border-bottom:1px solid rgba(255,255,255,.3);
+  padding-bottom:3px;transition:color .2s,border-color .2s;
+}
+.hero-pdf:hover{color:var(--gold-2);border-color:var(--gold-2)}
+.hero-pdf svg{width:16px;height:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;max-width:640px}
+.chip{
+  border:1px solid rgba(255,255,255,.22);color:#e9e5d8;
+  padding:8px 16px;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.03em;
+  transition:border-color .25s,color .25s,transform .25s;
+}
+.chip:hover{border-color:var(--gold);color:var(--gold-2);transform:translateY(-2px)}
+.cue{
+  position:absolute;left:50%;bottom:24px;transform:translateX(-50%);
+  color:rgba(255,255,255,.65);z-index:2;animation:bob 1.9s ease-in-out infinite;
+}
+.cue svg{width:26px;height:26px}
+@keyframes bob{50%{transform:translate(-50%,9px)}}
+
+/* ---------- Quiénes somos ---------- */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(36px,5vw,72px);align-items:center}
+.about-text p{color:var(--muted);margin-bottom:16px}
+.about-text h3{margin:26px 0 10px}
+.about-card{
+  background:linear-gradient(165deg,var(--green),var(--green-deep));
+  color:#f2efe6;border-radius:26px;padding:clamp(28px,4vw,44px);
+  position:relative;overflow:hidden;box-shadow:0 24px 60px rgba(14,59,46,.22);
+}
+.about-card::before{
+  content:'”';position:absolute;top:-30px;right:18px;
+  font-family:'Fraunces',serif;font-size:10rem;color:rgba(201,162,39,.18);line-height:1;
+}
+.about-card blockquote{
+  font-family:'Fraunces',serif;font-style:italic;
+  font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.4;margin-bottom:26px;
+}
+.about-card li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(255,255,255,.12);font-weight:600}
+.about-card li:first-of-type{border-top:0}
+.about-card li svg{width:18px;height:18px;color:var(--gold-2);flex-shrink:0;margin-top:4px}
+.about-card .place{margin-top:22px;font-size:.85rem;color:rgba(255,255,255,.6);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+
+/* ---------- Servicios ---------- */
+.svc-head{text-align:center;max-width:640px;margin:0 auto clamp(40px,6vw,64px)}
+.svc-head .lead{margin-inline:auto}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(18px,2.6vw,28px)}
+.svc{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(24px,3vw,34px);display:flex;flex-direction:column;position:relative;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.svc:hover{transform:translateY(-5px);box-shadow:0 20px 44px rgba(14,59,46,.12);border-color:transparent}
+.svc.featured{
+  background:linear-gradient(165deg,var(--green) 0%,var(--green-deep) 100%);
+  color:#f2efe6;border-color:rgba(201,162,39,.45);
+  box-shadow:0 24px 54px rgba(14,59,46,.28);
+}
+.badge{
+  position:absolute;top:-13px;right:26px;
+  background:linear-gradient(135deg,var(--gold),var(--gold-2));color:#241b04;
+  font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  padding:7px 14px;border-radius:999px;box-shadow:0 6px 16px rgba(201,162,39,.35);
+}
+.svc-icon{
+  width:52px;height:52px;border-radius:14px;display:grid;place-items:center;
+  background:#f1ecdf;color:var(--green);margin-bottom:18px;
+}
+.svc.featured .svc-icon{background:rgba(201,162,39,.16);color:var(--gold-2)}
+.svc-icon svg{width:24px;height:24px}
+.svc .sub{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.svc .price-row{display:flex;align-items:baseline;gap:10px;margin:14px 0 4px}
+.svc .price-label{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.svc.featured .price-label{color:rgba(242,239,230,.65)}
+.svc .price{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.9rem,3vw,2.35rem);letter-spacing:-.01em}
+.svc.featured .price{color:var(--gold-2)}
+.svc .short{font-size:.95rem;color:var(--muted)}
+.svc.featured .short{color:rgba(242,239,230,.78)}
+.svc-toggle{
+  margin-top:auto;padding-top:18px;background:none;border:0;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;width:100%;
+  font:inherit;font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--green);
+}
+.svc.featured .svc-toggle{color:var(--gold-2)}
+.svc-toggle svg{width:20px;height:20px;transition:transform .35s}
+.svc.open .svc-toggle svg{transform:rotate(180deg)}
+.svc-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.svc.open .svc-body{grid-template-rows:1fr}
+.svc-body>div{overflow:hidden}
+.svc-body ul{margin-top:16px}
+.svc-body li{display:flex;gap:12px;padding:13px 0;border-top:1px dashed var(--line)}
+.svc.featured .svc-body li{border-top-color:rgba(255,255,255,.14)}
+.svc-body li svg{width:17px;height:17px;color:var(--gold);flex-shrink:0;margin-top:4px}
+.li-name{font-weight:700;font-size:.95rem}
+.li-desc{font-size:.87rem;color:var(--muted);margin-top:2px}
+.svc.featured .li-desc{color:rgba(242,239,230,.72)}
+.note{
+  margin-top:16px;padding:14px 16px;border-radius:12px;font-size:.84rem;line-height:1.55;
+  background:#faf3df;border:1px solid #ecd9a0;color:#6d5b20;
+}
+.svc.featured .note{background:rgba(201,162,39,.12);border-color:rgba(201,162,39,.35);color:#ecd9a0}
+.sublist{margin:6px 0 0;padding-left:2px}
+.sublist li{border-top:0!important;padding:4px 0;font-size:.87rem;color:var(--muted)}
+.svc-pdf{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:var(--green);border-bottom:1px solid var(--gold);padding-bottom:2px}
+.svc-pdf:hover{color:var(--gold)}
+.svc-pdf svg{width:16px;height:16px}
+
+/* ---------- Cómo se contrata ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,30px);margin-top:clamp(36px,5vw,56px)}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 22px;transition:transform .3s,box-shadow .3s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(14,59,46,.10)}
+.step-num{
+  width:46px;height:46px;border-radius:50%;display:grid;place-items:center;
+  border:1.5px solid var(--gold);color:var(--gold);
+  font-family:'Fraunces',serif;font-size:1.25rem;font-weight:600;margin-bottom:16px;
+}
+.step h3{font-size:1.05rem;margin-bottom:8px}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- Banda CTA ---------- */
+.band{
+  background:linear-gradient(160deg,var(--green) 0%,var(--green-deep) 100%);
+  border-radius:28px;padding:clamp(44px,7vw,80px) clamp(24px,5vw,72px);
+  text-align:center;color:#fff;position:relative;overflow:hidden;
+  box-shadow:0 30px 70px rgba(14,59,46,.30);
+}
+.band::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(520px 300px at 50% 0%,rgba(201,162,39,.18),transparent 70%);
+  pointer-events:none;
+}
+.band .container{position:relative}
+.band h2{color:#fff;margin-bottom:12px}
+.band p{color:rgba(255,255,255,.78);margin-bottom:30px}
+.band .phone{
+  font-family:'Fraunces',serif;font-size:clamp(1.5rem,3.4vw,2.2rem);
+  color:var(--gold-2);border-bottom:2px solid rgba(201,162,39,.5);padding-bottom:4px;
+  transition:border-color .25s;
+}
+.band .phone:hover{border-color:var(--gold-2)}
+.band-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
+
+/* ---------- Contacto ---------- */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,5vw,72px);margin-top:clamp(36px,5vw,56px)}
+.info-row{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.info-row:last-of-type{border-bottom:0}
+.info-icon{
+  width:46px;height:46px;border-radius:13px;background:#f1ecdf;color:var(--green);
+  display:grid;place-items:center;flex-shrink:0;
+}
+.info-icon svg{width:20px;height:20px}
+.info-row .lbl{font-size:.75rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.info-row .val{font-weight:700;margin-top:2px}
+.info-row a.val:hover{color:var(--gold)}
+.social{display:flex;gap:12px;margin-top:22px}
+.social a{
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;color:var(--green);transition:.25s;
+}
+.social a:hover{background:var(--green);color:#fff;border-color:var(--green);transform:translateY(-3px)}
+.social svg{width:18px;height:18px}
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(24px,3.4vw,40px);box-shadow:0 20px 50px rgba(14,59,46,.08);
+}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field textarea{
+  width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
+  background:#fcfbf8;font:inherit;color:var(--ink);resize:vertical;
+  transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field textarea:focus{
+  outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(14,59,46,.12);background:#fff;
+}
+.form-status{min-height:26px;margin-top:14px;font-size:.9rem;font-weight:600}
+.form-status.ok{color:#1a7a4a}
+.form-status.err{color:#b3261e}
+.form-card .btn{width:100%}
+
+/* ---------- Footer ---------- */
+.footer{background:var(--green-deep);color:rgba(255,255,255,.72);padding:30px 0;margin-top:0}
+.footer .container{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footer .brand{color:#fff;font-size:1rem}
+.footer .brand img{width:28px;height:28px}
+.footer p{font-size:.85rem}
+.footer .social{margin:0}
+.footer .social a{border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.85)}
+.footer .social a:hover{background:var(--gold);border-color:var(--gold);color:#241b04}
+
+/* ---------- WhatsApp flotante ---------- */
+.wa-float{
+  position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;
+  background:#25D366;display:grid;place-items:center;z-index:90;
+  box-shadow:0 12px 28px rgba(0,0,0,.28);transition:transform .2s;
+  animation:pulse 2.4s ease-out infinite;
+}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(37,211,102,.45),0 12px 28px rgba(0,0,0,.28)}
+  70%{box-shadow:0 0 0 16px rgba(37,211,102,0),0 12px 28px rgba(0,0,0,.28)}
+  100%{box-shadow:0 0 0 0 rgba(37,211,102,0),0 12px 28px rgba(0,0,0,.28)}
+}
+
+/* ---------- Animaciones de aparición ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .about-card{order:-1}
+  .hero-inner{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:860px){
+  .menu-btn{display:flex}
+  .nav-links{
+    position:fixed;inset:0;z-index:0;background:#0b2f25;
+    flex-direction:column;justify-content:center;gap:26px;padding:96px 24px 40px;
+    transform:translateY(-102%);visibility:hidden;
+    transition:transform .38s ease,visibility .38s;
+  }
+  .nav.open,.nav.open .brand{color:#fff}
+  .nav.open::before{display:none}
+  .nav.open .nav-links a:not(.btn){font-size:1.25rem;color:#fff}
+  .nav.open .nav-links{transform:none;visibility:visible}
+  body.menu-locked{overflow:hidden}
+}
+@media (max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+  .band-cta .btn{width:100%}
+  .footer .container{flex-direction:column;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!-- ===== Navegación ===== -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#inicio" class="brand">
+      <img src="img/Logo180x180.png" alt="Logo de Soluciones STP" onerror="this.remove()">
+      Soluciones STP
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#inicio" class="active">Inicio</a>
+      <a href="#nosotros">Quiénes somos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== Hero ===== -->
+<header class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-inner">
+    <div class="hero-content">
+    <span class="eyebrow">Teneduría profesional · Gestión corporativa</span>
+    <h1>Servicio de Teneduría Profesional</h1>
+    <p class="slogan">«Trabajemos juntos y seré su compañero de crecimiento»</p>
+    <p class="desc">Asesoría corporativa, gestión tributaria, gestión comercial y contable, y gestión documental para impulsar el crecimiento de pequeños, medianos y grandes negocios y asociaciones en Nueva Gerona, Isla de la Juventud.</p>
+    <div class="hero-cta">
+      <a href="https://wa.me/message/BP4HAAUHZBAPK1" class="btn btn-gold" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Contácteme por WhatsApp
+      </a>
+      <a href="#servicios" class="btn btn-ghost">
+        Servicios 
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m0 0l-6-6m6 6l6-6"/></svg>
+      </a>
+      <a href="https://files.catbox.moe/9sm4np.pdf" class="hero-pdf" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        Ver servicios en PDF
+      </a>
+    </div>
+    
+    </div>
+    <div class="qr-card reveal d2">
+      <a href="https://wa.me/message/BP4HAAUHZBAPK1" target="_blank" rel="noopener noreferrer" aria-label="Escanear el código QR y escribir por WhatsApp">
+        <img src="qr-whatsapp.png" alt="Código QR de WhatsApp de Soluciones STP">
+      </a>
+      <p class="qr-cap">Escanee el código y escríbame por <span>WhatsApp</span></p>
+    </div>
+    </div>
+  </div>
+  <a href="#nosotros" class="cue" aria-label="Desplazarse al contenido">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</header>
+
+<!-- ===== Quiénes somos ===== -->
+<section class="section" id="nosotros">
+  <div class="container about-grid">
+    <div class="about-text reveal">
+      <span class="eyebrow">Quiénes somos</span>
+      <h2>Un compañero para el crecimiento de su negocio</h2>
+      <p>Este negocio nace a partir de la iniciativa y como propósito de ayudar a impulsar, colaborar y contribuir al crecimiento y desarrollo de pequeños, medianos y grandes negocios, asociaciones y otros sectores comerciales.</p>
+      <h3>Experiencia</h3>
+      <p>Mi experiencia se basa en la conceptualización e implementación exitosa de los mecanismos necesarios de gestión corporativa, de la que se derivan esferas notables como la asesoría corporativa, la gestión tributaria y la gestión comercial y contable.</p>
+    </div>
+    <div class="about-card reveal d1">
+      <blockquote>«Trabajemos juntos y seré su compañero de crecimiento»</blockquote>
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Asesoría corporativa</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Gestión tributaria</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Gestión comercial y contable</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Gestión documental</li>
+      </ul>
+      <p class="place">Nueva Gerona · Isla de la Juventud</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Servicios ===== -->
+<section class="section" id="servicios" style="background:#f4f1e9">
+  <div class="container">
+    <div class="svc-head reveal">
+      <span class="eyebrow">Servicios</span>
+      <h2>Escoja los servicios de su preferencia</h2>
+      <p class="lead">Impulse su negocio a niveles superiores. Toque «Ver qué incluye» en cada servicio para conocer todos los detalles.</p>
+      <a href="https://files.catbox.moe/9sm4np.pdf" class="svc-pdf" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        Ver archivo en PDF
+      </a>
+    </div>
+    <div class="svc-grid">
+
+      <article class="svc featured reveal">
+        <span class="badge">Todo incluido</span>
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+        <span class="sub">Servicio de Teneduría de libros</span>
+        <h3>Servicio Completo STL</h3>
+        <div class="price-row"><span class="price-label">Precio del servicio</span></div>
+        <div class="price">$45,000.00</div>
+        <p class="short">Este servicio refiere <strong>todos</strong> los servicios de gestión que se describen a continuación, en un solo contrato.</p>
+        <button class="svc-toggle" aria-expanded="false">Ver qué incluye
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="svc-body"><div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Servicio de Gestión Tributaria</div><div class="li-desc">Control y pago de impuestos, registros ONAT, nóminas y Declaración Jurada.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Servicio de Gestión Comercial y Contable</div><div class="li-desc">Registros contables, inventarios, fichas de costo y facturación.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Servicio de Gestión Documental y Asesoría</div><div class="li-desc">Documentos legales, gestión de la información y asesoría corporativa.</div></div></li>
+          </ul>
+          <p class="note"><strong>Nota importante:</strong> todos los servicios se contratan a través del contrato de prestación de servicios de teneduría de libros.</p>
+        </div></div>
+      </article>
+
+      <article class="svc reveal d1">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M19 5L5 19"/><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg></div>
+        <span class="sub">Gestión tributaria</span>
+        <h3>Servicio de Gestión Tributaria</h3>
+        <div class="price-row"><span class="price-label">Precio del servicio</span></div>
+        <div class="price">$35,000.00</div>
+        <p class="short">Este servicio incluye <strong>todos</strong> los aspectos de gestión referidos a continuación.</p>
+        <button class="svc-toggle" aria-expanded="false">Ver qué incluye
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="svc-body"><div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Sistema de control, tendencias y pago de impuestos</div><div class="li-desc">No solo el cálculo y pago de los tributos, sino también un sistema de tendencias con vista al llenado de la DJ-08.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Registro de ingresos y gastos diario según modelo ONAT</div><div class="li-desc">Llenado del registro de ingresos y gastos exigido por la ONAT.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Nómina mensual para cálculo de impuestos por trabajadores contratados</div><div class="li-desc">Llenado de la nómina exigida para el pago de los tributos de los trabajadores.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Cálculo y llenado de la Declaración Jurada</div><div class="li-desc">Por separado cuesta $500.00 y es <strong>gratuito</strong> si existe compromiso de contratar algún otro servicio.</div></div></li>
+          </ul>
+          <p class="note"><strong>Nota importante:</strong> este servicio refiere trabajo con documentación a partir de la información gestionada y entregada por el cliente, sin responsabilidad del prestador sobre la fiabilidad de la misma. Para la asesoría y gestión de la información de todo el trabajo del servicio se requiere la contratación del Servicio de Gestión Documental y Asesoría.</p>
+        </div></div>
+      </article>
+
+      <article class="svc reveal">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 20V10M18 20V4M6 20v-4"/></svg></div>
+        <span class="sub">Gestión comercial y contable</span>
+        <h3>Servicio de Gestión Comercial y Contable</h3>
+        <div class="price-row"><span class="price-label">Precio del servicio</span></div>
+        <div class="price">$35,000.00</div>
+        <p class="short">Este servicio incluye <strong>todos</strong> los aspectos de gestión referidos a continuación.</p>
+        <button class="svc-toggle" aria-expanded="false">Ver qué incluye
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="svc-body"><div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Control y análisis de registros contables</div><div class="li-desc">Llenado y análisis del registro contable de su negocio.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Control y análisis de inventarios</div><div class="li-desc">Trabajo con los inventarios de su negocio.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Confección de fichas de costo</div><div class="li-desc">Confección de las fichas de costo.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Facturación</div><div class="li-desc">Confección y envío de las facturas.</div></div></li>
+          </ul>
+          <p class="note"><strong>Nota importante:</strong> este servicio refiere trabajo con documentación a partir de la información gestionada y entregada por el cliente, sin responsabilidad del prestador sobre la fiabilidad de la misma. Para la asesoría y gestión de la información de todo el trabajo del servicio se requiere la contratación del Servicio de Gestión Documental y Asesoría.</p>
+        </div></div>
+      </article>
+
+      <article class="svc reveal d1">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8m8 4H8m2-8H8"/></svg></div>
+        <span class="sub">Gestión documental y asesoría</span>
+        <h3>Servicio de Gestión Documental y Asesoría</h3>
+        <div class="price-row"><span class="price-label">Precio del servicio</span></div>
+        <div class="price">$30,000.00</div>
+        <p class="short">Este servicio incluye <strong>todos</strong> los aspectos de gestión referidos a continuación.</p>
+        <button class="svc-toggle" aria-expanded="false">Ver qué incluye
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="svc-body"><div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Revisión, corrección y redacción de documentos legales</div>
+              <ul class="sublist">
+                <li>· Contratos y convenios</li>
+                <li>· Dictámenes legales</li>
+                <li>· Reclamaciones comerciales</li>
+                <li>· Actas administrativas</li>
+                <li>· Instrumentos de pago</li>
+              </ul>
+            </div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Gestión de la información</div><div class="li-desc">Gestión de la información de los servicios anteriores.</div></div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><div class="li-name">Asesoría corporativa</div><div class="li-desc">Asesoría legal y corporativa de todos los servicios.</div></div></li>
+          </ul>
+          <p class="note"><strong>Nota importante:</strong> este servicio refiere trabajo con documentación a partir de la información gestionada y entregada por el cliente, sin responsabilidad del prestador sobre la fiabilidad de la misma.</p>
+        </div></div>
+      </article>
+
+    </div>
+
+    <div class="reveal">
+      <h2 style="text-align:center;margin-top:clamp(56px,8vw,90px);font-size:clamp(1.4rem,2.6vw,1.9rem)">¿Cómo se contrata?</h2>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Contacto</h3><p>Escríbame por WhatsApp y cuénteme qué necesita su negocio.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>Contrato</h3><p>Firmamos el contrato de prestación de servicios de teneduría de libros.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>Documentación</h3><p>Usted entrega la información y los documentos de su negocio.</p></div>
+        <div class="step"><div class="step-num">4</div><h3>Acompañamiento</h3><p>Gestiono, asesoro y le acompaño como su compañero de crecimiento.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Banda de contacto directo ===== -->
+<section class="section" id="llamar" style="padding-top:clamp(56px,8vw,90px)">
+  <div class="container">
+    <div class="band reveal">
+      <h2>¿Le gustaría contactarme?</h2>
+      <p>Comuníquese ahora mismo y conversemos sobre el crecimiento de su negocio.</p>
+      <a href="https://wa.me/message/BP4HAAUHZBAPK1" class="phone">+53 58755513</a>
+      <div class="band-cta">
+        <a href="https://walink.co/b01401" class="btn btn-wa" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <a href="mailto:yoepro2022@gmail.com" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          Enviar correo
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contacto ===== -->
+<section class="section" id="contacto" style="padding-top:0">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Contacto</span>
+      <h2>Hablemos de su negocio</h2>
+      <p class="lead">Trabajemos juntos y seré su compañero de crecimiento. Escríbame por el formulario o visíteme en la oficina.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="lbl">Dirección</div><div class="val">Calle 49 entre 22 y 24, Nueva Gerona, Isla de la Juventud</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><div class="lbl">Horario</div><div class="val">Lunes a Viernes: 10:00 AM – 4:00 PM<br>Sábado: 10:00 AM – 1:00 PM</div></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><div class="lbl">Teléfono</div><a class="val" href="tel:+5358755513">+53 58755513</a></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg></div>
+          <div><div class="lbl">Correo</div><a class="val" href="mailto:yoepro2022@gmail.com">yoepro2022@gmail.com</a></div>
+        </div>
+        <div class="social">
+          <a href="https://www.facebook.com/sertenprof" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Soluciones STP">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://x.com/yoepro2022" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter) de Soluciones STP">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/sertenprof" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Soluciones STP">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="form-card reveal d1">
+        <form id="contactForm" action="https://formspree.io/f/mpqyqrnb" method="POST">
+          <div class="field">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" placeholder="Su nombre" required>
+          </div>
+          <div class="field">
+            <label for="email">Correo</label>
+            <input type="email" id="email" name="email" placeholder="Su correo electrónico" required>
+          </div>
+          <div class="field">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="5" placeholder="Cuénteme en qué puede ayudarle a su negocio" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-green" id="formBtn">Enviar mensaje</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container">
+    <a href="#inicio" class="brand">
+      <img src="img/Logo180x180.png" alt="Logo de Soluciones STP" onerror="this.remove()">
+      Soluciones STP
+    </a>
+    <p>© <span id="year">2026</span> Soluciones STP · Teneduría profesional en Nueva Gerona, Isla de la Juventud</p>
+    <div class="social">
+      <a href="https://www.facebook.com/sertenprof" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="https://x.com/yoepro2022" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/sertenprof" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== Botón flotante de WhatsApp ===== -->
+<a href="https://wa.me/message/BP4HAAUHZBAPK1" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Escríbame por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+(function(){
+  'use strict';
+  var nav = document.getElementById('nav');
+  var navLinks = document.getElementById('navLinks');
+  var menuBtn = document.getElementById('menuBtn');
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Estado de la barra al desplazar */
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 40); }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* Menú móvil */
+  function closeMenu(){
+    nav.classList.remove('open');
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded','false');
+    menuBtn.setAttribute('aria-label','Abrir menú');
+    document.body.classList.remove('menu-locked');
+  }
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navLinks.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+    document.body.classList.toggle('menu-locked', open);
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+
+  /* Aparición de secciones */
+  var revealEls = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Enlace activo según la sección visible */
+  var sections = ['inicio','nosotros','servicios','contacto'].map(function(id){ return document.getElementById(id); });
+  var linkMap = {};
+  navLinks.querySelectorAll('a[href^="#"]').forEach(function(a){ linkMap[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var secIo = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) {
+          navLinks.querySelectorAll('a').forEach(function(a){ a.classList.remove('active'); });
+          var link = linkMap[e.target.id];
+          if (link) link.classList.add('active');
+        }
+      });
+    }, {rootMargin: '-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if (s) secIo.observe(s); });
+  }
+
+  /* Acordeones de servicios */
+  document.querySelectorAll('.svc-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.svc');
+      var open = card.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.firstChild && (btn.childNodes[0].textContent = open ? 'Cerrar ' : 'Ver qué incluye ');
+    });
+  });
+
+  /* Formulario de contacto (Formspree) */
+  var form = document.getElementById('contactForm');
+  var status = document.getElementById('formStatus');
+  var formBtn = document.getElementById('formBtn');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    status.className = 'form-status';
+    status.textContent = 'Enviando…';
+    formBtn.disabled = true;
+    fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: {'Accept': 'application/json'}
+    }).then(function(res){
+      if (res.ok) {
+        status.className = 'form-status ok';
+        status.textContent = '¡Mensaje enviado! Le responderé pronto.';
+        form.reset();
+      } else {
+        throw new Error('err');
+      }
+    }).catch(function(){
+      status.className = 'form-status err';
+      status.textContent = 'No se pudo enviar. Inténtelo de nuevo o escríbame por WhatsApp.';
+    }).finally(function(){
+      formBtn.disabled = false;
+    });
+  });
+
+  /* Año dinámico */
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
